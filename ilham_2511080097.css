@@ -9,6 +9,14 @@
   box-sizing: border-box;
 }
 
+body {
+  -webkit-user-select: none;  /* Safari, Chrome baru */
+  -moz-user-select: none;     /* Firefox */
+  -ms-user-select: none;      /* IE10+ */
+  user-select: none;          /* Standar */
+  -webkit-touch-callout: none; /* Disable menu saat tekan jari lama di iOS */
+}
+
 header {
   position: sticky; /* Agar Posisi Header selalu nempel diatas layar */
   background-color: #ff4748;

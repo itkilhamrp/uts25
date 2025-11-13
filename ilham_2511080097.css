@@ -1,0 +1,290 @@
+@font-face { /* Fungsi properti dan nilai ini untuk menambah Custom Font  */
+  font-family: CruyffSans;
+  src: url(fonts/CruyffSansNormal+DINArabic+SSTThai-Regular.otf);
+}
+
+* { /* Fungsi properti dan nilai ini untuk menghilangkan default margin dan padding ke nilai 0 */
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  position: sticky; /* Agar Posisi Header selalu nempel diatas layar */
+  background-color: #ff4748;
+  padding: 5px;
+  top: 0; /* Properti pendukung position: sticky */
+  z-index: 11; /* Untuk mengatur posisi Layer */
+
+  a {
+    text-decoration: none; /* Agar garis bawah atau underline dari teks link jadi hilang */
+  }
+
+}
+
+.header1 {
+  display: flex; /*  properti display dan nilai flex berfungsi untuk mengaktifkan model tata letak FlexBox */
+  justify-content: flex-end; /* Agar posisi isi Header nya ke kanan */
+  align-items: center; /* Biar Posisi nya ke tengah tapi secara middle */
+  margin: 0 5rem 0 5rem; /* Margin Kanan dan Kiri */
+}
+
+.profile1 {
+  height: 32px;
+  width: 32px;
+  border: 1px solid #fff;
+  border-radius: 20px;
+}
+
+.logo_links1 {
+  display: flex;
+  align-items: center;
+  margin-right: auto; /* Agar posisi logo nya ke kiri kebalikan dari kanan */
+}
+
+.logo_links1:hover {
+  transform: scale(1.05); /* Efek Hover ketika di sentuh ukuran logo nya jadi membesar */
+}
+
+.logo1 {
+  height: 50px;
+}
+
+.nav_links {
+  list-style: none; /* agar tampilan bullet points dari tag ul dan li jadi hilang */
+}
+
+.nav_links li {
+  display: inline-block; /* fungsi properti dan nilai ini agar elemen di susun dalam satu baris*/
+  padding: 5px 12px;
+}
+
+.nav_links li a {
+  color: #fff;
+  font-weight: bold; /* Text nya jadi tebal */
+  font-family: CruyffSans;
+}
+
+.nav_links li a:hover { /* Efek Hover ketika di sentuh */
+  color: #61d15b;
+}
+
+.container-1 {
+  margin-top: 0;
+  margin-left: 6rem; /* Properti untuk mengatur ukuran margin */
+  margin-right: 6rem;
+}
+
+.slides {
+  height: 100vh; /* nilai height 100vh itu agar ukuran tinggi nya sesuai layar masing-masing perangkat */
+}
+
+.slide1 {
+  background-color: #fff;
+  align-content: center;
+}
+
+.myNameTitle {
+  display: flex;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: bold;
+  font-family: CruyffSans;
+  text-align: center; /* properti dan nilai ini berfungsi agar posisi text ke tengah */
+}
+
+.myNameTitle h1 {
+  color: #ff4748;
+}
+
+.myNameTitle span {
+  color: #000;
+}
+
+.slide2 {
+  background-color: #fff;
+  align-content: center;
+}
+
+.myDescription {
+  display: flex;
+  flex-direction: column; /* Nilai column agar posisi elemen didalam tag atau class ini, posisinya baris baru ke bawah, mirip fungsi tag <br/> */
+  text-align: center; /* Properti dan nilai ini agar posisi text ke tengah */
+}
+
+.myDescription h1 {
+  font-family: "Verdana";
+}
+
+.myDescription hr {
+  border: 0;
+  height: 3px;
+  background: #ff4748;
+}
+
+.myDescription p {
+  font-size: 30px;
+  font-weight: bold;
+  font-family: CruyffSans;
+}
+
+.myDescription span {
+  color: #ff4748;
+}
+
+.slide3 {
+  background-color: #fff;
+  align-content: center;
+}
+
+.myBiodata {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.myBiodata h1 {
+  font-family: "Verdana";
+}
+
+.myBiodata hr {
+  border: 0;
+  height: 3px;
+  background: #ff4748;
+}
+
+.tablebio {
+  display: flex;
+  justify-content: center;
+}
+
+.tbio th, td {
+  padding: 8px 20px;
+  text-align: start; /* nilai start = dari kiri */
+  font-family: CruyffSans;
+  font-size: 18px;
+}
+
+.slide4 {
+  align-content: center;
+  background-color: #fff;
+}
+
+.myHobbies {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.myHobbies h1 {
+  font-family: "Verdana";
+}
+
+.myHobbies hr {
+  border: 0;
+  height: 3px;
+  background: #ff4748;
+}
+
+.boxHobby {
+  display: flex;
+  flex-wrap: wrap; /* Fungsi properti flex-wrap nilai wrap agar saat lebar layar dikecilkan makan elemen akan ke bawah */
+  gap: 25px; /* Fungsi properti gap untuk memberi jarak antar elemen jika sudah pakai properti display: flex, grid atau lainnya */
+}
+
+.boxH {
+  height: auto;
+  width: 200px;
+  flex: 1 0 200px; /* properti untuk mengatur ukuran elemen hanya untuk yang sudah pakai display: flex; */
+  border-radius: 20px; /*  properti untuk membuat sudut elemen melengkung */
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2); /* properti untuk mmebuat bayangan di sisi elemen */
+  padding: 50px 0 50px 0;
+  align-content: center;
+  font-weight: bold;
+  font-size: 25px;
+  font-family: "Trebuchet MS";
+  color: #ff4748;
+}
+
+.boxH:hover {
+  transform: scale(1.05);
+}
+
+.slide5 {
+  align-content: center;
+  background-color: #fff;
+}
+
+.myContact {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+
+}
+
+.myContact h1 {
+  font-family: "Verdana";
+}
+
+.myContact hr {
+  border: 0;
+  height: 3px;
+  background: #ff4748;
+}
+
+.contact_links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;  /* Hilangkan margin default ul jika ada */
+  padding: 0;
+  list-style: none;
+}
+
+.contact_links img {
+  height: 35px;
+  width: 35px;
+  margin-right: 5px;
+}
+
+.contact_links a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #fff;
+  font-weight: bolder;
+  font-size: 20px;
+  font-family: CruyffSans;
+  background: #00ee49;
+  padding: 5px 30px 5px 15px;
+  border-radius: 20px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2); /* Properti untuk mmebuat bayangan di sisi elemen */
+}
+
+.contact_links a:hover {
+  transform: scale(1.05); /* Properti untuk mengubah ukuran skala */
+  background:  #03cf52;
+}
+
+footer {
+  background-color: #ff4748;
+}
+
+.foot-text-1 {
+  display: flex;
+  justify-content: flex-end; /* Agar posisi isi Footer nya ke kanan */
+  margin: 0 5rem 0 5rem; /* Margin Kanan dan Kiri */
+  padding: 10px;
+  font-family: CruyffSans;
+  font-weight: bold;
+}
+.copyright-1 {
+  color: #fff;
+  margin-right: auto; /* Agar posisi Text Copyright nya ke kiri kebalikan dari kanan */
+}
+.author-1 {
+  color: #000;
+}
